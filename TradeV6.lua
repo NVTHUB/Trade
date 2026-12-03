@@ -397,7 +397,7 @@ local function functionB()
     local folderChanged = false
 
     task.spawn(function()
-        task.wait(300)
+        task.wait(300000)
         if LocalPlayer then
             LocalPlayer:Kick("He thong: Da het 5 phut treo may, tu dong thoat de bao mat!")
         end
