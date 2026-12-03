@@ -118,7 +118,6 @@ local function enterGame()
         ui.set_app_visibility("MainMenuApp", false)
         ui.set_app_visibility("NewsApp", false)
         ui.set_app_visibility("DialogApp", false)
-        API:WaitForChild("DailyLoginAPI/ClaimDailyReward"):InvokeServer()
     end)
 end
 enterGame()
